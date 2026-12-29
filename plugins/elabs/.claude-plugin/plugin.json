@@ -1,0 +1,23 @@
+{
+  "name": "elabs",
+  "version": "1.0.0",
+  "description": "Make images with E-Labs. You see the price and approve each order in your browser.",
+  "author": {
+    "name": "E-Labs",
+    "url": "https://www.elabsai.com"
+  },
+  "homepage": "https://www.elabsai.com/features/connect/",
+  "repository": "https://github.com/ELABS-AI/elabs-plugin",
+  "license": "MIT",
+  "keywords": [
+    "images",
+    "ai-images",
+    "mcp",
+    "creative"
+  ],
+  "displayName": "E-Labs",
+  "icon": "./logo.svg",
+  "documentationUrl": "https://www.elabsai.com/features/connect/",
+  "privacyPolicyUrl": "https://www.elabsai.com/privacy",
+  "termsOfServiceUrl": "https://www.elabsai.com/terms"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "elabs": {
+      "type": "http",
+      "url": "https://www.elabsai.com/api/mcp"
+    }
+  }
+}

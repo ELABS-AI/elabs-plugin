@@ -1,0 +1,14 @@
+{
+  "name": "elabs-ai",
+  "description": "E-Labs plugins",
+  "owner": {
+    "name": "E-Labs"
+  },
+  "plugins": [
+    {
+      "name": "elabs",
+      "source": "./plugins/elabs",
+      "description": "Make images with E-Labs. You see the price and approve each order in your browser."
+    }
+  ]
+}
