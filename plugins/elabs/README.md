@@ -20,7 +20,10 @@ Then type `/mcp` in Claude Code, choose elabs and sign in.
 ```
 codex plugin marketplace add ELABS-AI/elabs-plugin
 codex plugin add elabs@elabs-ai
+codex mcp login elabs
 ```
+
+The last line opens E-Labs in your browser so you can sign in. Then start `codex`.
 
 **Any other app that supports MCP**: add this address and sign in when your browser opens.
 
